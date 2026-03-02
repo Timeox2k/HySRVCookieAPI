@@ -1,0 +1,4 @@
+name: CookieAPI
+version: '1.0-SNAPSHOT'
+main: de.timeox2k.CookieAPI
+api-version: '1.21'
