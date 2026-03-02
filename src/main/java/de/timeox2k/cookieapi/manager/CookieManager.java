@@ -1,17 +1,17 @@
-package de.timeox2k.manager;
+package de.timeox2k.cookieapi.manager;
 
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
-import de.timeox2k.CookieAPI;
+import de.timeox2k.cookieapi.CookieAPI;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.entity.Player;
 
 import java.sql.*;
 
-public class DatabaseManager {
+public class CookieManager {
     private HikariDataSource dataSource;
 
-    public DatabaseManager() {
+    public CookieManager() {
         final FileConfiguration configuration = CookieAPI.getInstance().getConfig();
         HikariConfig config = new HikariConfig();
         config.setJdbcUrl(configuration.getString("MySQL.host"));

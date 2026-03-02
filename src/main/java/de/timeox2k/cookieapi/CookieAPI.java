@@ -1,6 +1,6 @@
-package de.timeox2k;
+package de.timeox2k.cookieapi;
 
-import de.timeox2k.manager.DatabaseManager;
+import de.timeox2k.cookieapi.manager.CookieManager;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.plugin.PluginManager;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -8,7 +8,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 public final class CookieAPI extends JavaPlugin {
 
     private static CookieAPI instance;
-    private DatabaseManager databaseManager;
+    private CookieManager databaseManager;
 
     @Override
     public void onEnable() {
@@ -24,12 +24,12 @@ public final class CookieAPI extends JavaPlugin {
         config.options().copyDefaults(true);
         saveConfig();
 
-        databaseManager = new DatabaseManager();
+        databaseManager = new CookieManager();
 
         saveConfig();
     }
 
-    public DatabaseManager getDatabaseManager() {
+    public CookieManager getDatabaseManager() {
         return databaseManager;
     }
 
